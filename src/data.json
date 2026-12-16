@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "Interstellar", "type": "movie", "year": 2014, "done": true, "rating": 5 },
+  { "id": 2, "title": "Το Νησί", "type": "book", "year": 2005, "done": false, "rating": 0 },
+  { "id": 3, "title": "Dune: Part Two", "type": "movie", "year": 2024, "done": false, "rating": 0 },
+  { "id": 4, "title": "Clean Code", "type": "book", "year": 2008, "done": true, "rating": 4 },
+  { "id": 5, "title": "Spirited Away", "type": "movie", "year": 2001, "done": false, "rating": 0 },
+  { "id": 6, "title": "Ο Μικρός Πρίγκιπας", "type": "book", "year": 1943, "done": false, "rating": 0 }
+]
